@@ -2,7 +2,7 @@
 name: Reconnaissance & OSINT Automation
 description: Passive and active reconnaissance, subdomain enumeration, DNS analysis, technology fingerprinting, subdomain takeover detection, cloud asset discovery, API recon, and OSINT correlation for authorized security assessments
 version: 4.0.0
-author: Masriyan
+author: S.H.Rafat
 tags: [cybersecurity, reconnaissance, osint, enumeration, dns, subdomain, fingerprinting, cloud, api-recon, takeover]
 ---
 
